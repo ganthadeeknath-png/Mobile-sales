@@ -14,6 +14,7 @@ An interactive dashboard built in Microsoft Power BI to explore mobile sales dat
 
 ## Tools
 - Microsoft Power BI
+- Microsoft Excel
 
 ## Files
 - `README.md` — project overview.
